@@ -1,7 +1,8 @@
 # backend/services/reminders.py
 # Writes rows into `reminders`. Two triggers:
-# 1. check_bills(db) - run once a day (Step 5)
+# 1. check_bills(db) - run every 6 hours (Step 5)
 # 2. check_budget(db, tx) - run right after a transaction is created or edited
+from calendar import monthrange
 from datetime import date, timedelta
 from decimal import Decimal
 
@@ -14,11 +15,59 @@ from backend.models.reminder import Reminder
 from backend.models.transaction import Transaction
 
 
-def check_bills(db: Session, today: date | None = None) -> int:
-    """Add a 'bill_due' reminder for each active recurring item whose next_date
-    is within alert_days. Never adds two for the same item + due date.
-    Returns how many were added."""
+def _add_months(d: date, months: int) -> date:
+    """Same day N months later, clamped to the month's last day (31 Jan + 1 -> 28/29 Feb)."""
+    total = d.month - 1 + months
+    year, month = d.year + total // 12, total % 12 + 1
+    return d.replace(year=year, month=month, day=min(d.day, monthrange(year, month)[1]))
+
+
+def next_occurrence(d: date, frequency: str) -> date | None:
+    """The due date after d for this frequency, or None if the frequency is unknown."""
+    if frequency == "daily":
+        return d + timedelta(days=1)
+    if frequency == "weekly":
+        return d + timedelta(weeks=1)
+    if frequency == "monthly":
+        return _add_months(d, 1)
+    if frequency == "yearly":
+        return _add_months(d, 12)
+    return None
+
+
+def advance_past_due(db: Session, today: date | None = None) -> int:
+    """Move every active recurring item whose next_date has passed on to its next
+    due date that is today or later. Loops, so several missed periods (e.g. the
+    server was off for two months) are all skipped in one run.
+    Items with an unknown frequency are left alone.
+    Returns how many items were moved. Does not commit."""
     today = today or date.today()
+    moved = 0
+    items = db.execute(
+        select(RecurringTransaction).where(
+            RecurringTransaction.active.is_(True),
+            RecurringTransaction.next_date.is_not(None),
+            RecurringTransaction.next_date < today,
+        )
+    ).scalars()
+    for r in items:
+        new_date = r.next_date
+        while new_date is not None and new_date < today:
+            new_date = next_occurrence(new_date, r.frequency)
+        if new_date is None:
+            continue  # unknown frequency: leave it for a human to fix
+        r.next_date = new_date
+        moved += 1
+    return moved
+
+
+def check_bills(db: Session, today: date | None = None) -> int:
+    """Roll overdue items forward, then add a 'bill_due' reminder for each active
+    recurring item whose next_date is within alert_days. Never adds two for the
+    same item + due date. Returns how many reminders were added."""
+    today = today or date.today()
+    advance_past_due(db, today)
+    db.flush()  # so the query below sees the new next_date values
     added = 0
     items = db.execute(
         select(RecurringTransaction).where(
