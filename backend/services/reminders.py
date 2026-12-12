@@ -1,6 +1,6 @@
 # backend/services/reminders.py
 # Writes rows into `reminders`. Two triggers:
-# 1. check_bills(db) - run once a day (Step 5)
+# 1. check_bills(db) - run every 6 hours (Step 5)
 # 2. check_budget(db, tx) - run right after a transaction is created or edited
 from calendar import monthrange
 from datetime import date, timedelta
