@@ -1,0 +1,501 @@
+transaction_date,category,description,amount,transaction_type
+2026-04-28,Food,Groceries,27.46,expense
+2026-03-15,Food,Groceries,16.12,expense
+2026-01-26,Transport,Taxi,25.18,expense
+2026-05-02,Bills,Electricity Bill,99.79,expense
+2026-01-22,Food,Lunch,39.18,expense
+2026-06-29,Shopping,Online Shopping,264.42,expense
+2026-05-02,Entertainment,Games,128.19,expense
+2026-07-03,Transport,Bus,13.67,expense
+2026-03-06,Entertainment,Movie,62.74,expense
+2026-07-17,Transport,Bus,28.99,expense
+2026-08-01,Shopping,Clothes,149.25,expense
+2026-03-16,Transport,Taxi,12.66,expense
+2026-06-25,Food,Coffee,34.99,expense
+2026-03-07,Transport,Bus,6.66,expense
+2026-03-05,Entertainment,Movie,112.12,expense
+2026-07-17,Entertainment,Games,96.46,expense
+2026-06-01,Bills,Internet Bill,177.67,expense
+2026-01-20,Food,Dinner,42.52,expense
+2026-01-01,Entertainment,Subscription,118.3,expense
+2026-03-29,Entertainment,Subscription,26.92,expense
+2026-01-25,Entertainment,Subscription,114.84,expense
+2026-06-04,Shopping,Clothes,74.52,expense
+2026-03-22,Food,Lunch,31.38,expense
+2026-01-27,Entertainment,Subscription,86.14,expense
+2026-02-01,Entertainment,Subscription,79.28,expense
+2026-06-06,Shopping,Electronics,176.1,expense
+2026-02-11,Bills,Internet Bill,195.39,expense
+2026-04-06,Bills,Electricity Bill,176.18,expense
+2026-03-08,Shopping,Online Shopping,87.75,expense
+2026-04-01,Transport,Bus,8.21,expense
+2026-01-06,Food,Coffee,42.26,expense
+2026-01-03,Food,Dinner,27.47,expense
+2026-07-23,Bills,Phone Bill,45.62,expense
+2026-03-26,Food,Lunch,20.72,expense
+2026-05-27,Transport,Grab,25.95,expense
+2026-08-05,Entertainment,Subscription,17.49,expense
+2026-08-18,Entertainment,Games,54.38,expense
+2026-07-21,Transport,MRT,20.31,expense
+2026-07-02,Food,Coffee,8.86,expense
+2026-06-12,Entertainment,Subscription,15.21,expense
+2026-01-26,Shopping,Clothes,13.94,expense
+2026-03-28,Transport,Grab,6.51,expense
+2026-05-20,Bills,Phone Bill,155.92,expense
+2026-03-17,Entertainment,Subscription,52.95,expense
+2026-08-17,Entertainment,Movie,123.46,expense
+2026-07-20,Food,Groceries,23.67,expense
+2026-05-19,Shopping,Online Shopping,274.96,expense
+2026-05-18,Transport,Bus,4.9,expense
+2026-04-08,Bills,Phone Bill,171.46,expense
+2026-01-13,Food,Dinner,24.69,expense
+2026-07-12,Shopping,Online Shopping,82.41,expense
+2026-07-04,Bills,Internet Bill,199.19,expense
+2026-03-30,Shopping,Online Shopping,62.89,expense
+2026-06-21,Bills,Phone Bill,182.66,expense
+2026-03-17,Food,Coffee,25.4,expense
+2026-06-02,Shopping,Online Shopping,195.59,expense
+2026-07-25,Transport,MRT,8.7,expense
+2026-06-07,Bills,Phone Bill,121.1,expense
+2026-03-07,Bills,Internet Bill,56.23,expense
+2026-04-04,Food,Lunch,7.35,expense
+2026-05-09,Entertainment,Games,74.98,expense
+2026-08-17,Entertainment,Games,47.33,expense
+2026-08-19,Shopping,Clothes,252.03,expense
+2026-03-12,Shopping,Electronics,242.57,expense
+2026-01-13,Entertainment,Games,78.56,expense
+2026-08-27,Bills,Electricity Bill,157.9,expense
+2026-03-26,Food,Dinner,7.57,expense
+2026-07-01,Shopping,Online Shopping,165.71,expense
+2026-01-22,Entertainment,Movie,60.53,expense
+2026-03-20,Shopping,Electronics,153.48,expense
+2026-03-13,Transport,MRT,9.63,expense
+2026-08-08,Shopping,Online Shopping,250.2,expense
+2026-05-20,Entertainment,Movie,135.35,expense
+2026-08-10,Transport,Bus,17.42,expense
+2026-05-29,Food,Groceries,40.69,expense
+2026-01-14,Transport,MRT,2.39,expense
+2026-04-09,Bills,Phone Bill,125.74,expense
+2026-07-10,Bills,Electricity Bill,61.36,expense
+2026-04-23,Bills,Phone Bill,126.44,expense
+2026-02-06,Shopping,Online Shopping,218.48,expense
+2026-06-28,Transport,Grab,8.01,expense
+2026-01-11,Transport,Bus,27.18,expense
+2026-05-22,Shopping,Electronics,188.38,expense
+2026-01-21,Transport,MRT,14.29,expense
+2026-03-23,Bills,Internet Bill,149.72,expense
+2026-04-10,Shopping,Clothes,226.54,expense
+2026-07-07,Bills,Electricity Bill,131.76,expense
+2026-08-22,Transport,Grab,12.35,expense
+2026-01-15,Transport,Grab,19.08,expense
+2026-02-25,Transport,Bus,9.01,expense
+2026-02-13,Bills,Internet Bill,194.94,expense
+2026-06-17,Shopping,Electronics,162.17,expense
+2026-05-07,Bills,Phone Bill,105.21,expense
+2026-07-09,Food,Lunch,41.52,expense
+2026-01-17,Transport,Taxi,23.96,expense
+2026-08-27,Food,Dinner,37.34,expense
+2026-02-09,Entertainment,Movie,138.61,expense
+2026-07-12,Food,Coffee,23.39,expense
+2026-04-06,Shopping,Electronics,283.61,expense
+2026-01-17,Entertainment,Games,40.51,expense
+2026-05-21,Bills,Internet Bill,135.29,expense
+2026-07-02,Transport,Taxi,24.98,expense
+2026-08-02,Food,Groceries,16.33,expense
+2026-01-22,Entertainment,Games,76.66,expense
+2026-07-05,Shopping,Online Shopping,134.53,expense
+2026-07-12,Shopping,Online Shopping,106.55,expense
+2026-01-03,Shopping,Electronics,225.48,expense
+2026-04-02,Entertainment,Movie,27.39,expense
+2026-01-02,Bills,Electricity Bill,120.77,expense
+2026-04-08,Food,Groceries,11.28,expense
+2026-07-07,Bills,Internet Bill,67.06,expense
+2026-08-27,Shopping,Online Shopping,288.59,expense
+2026-06-04,Shopping,Clothes,214.98,expense
+2026-05-22,Entertainment,Movie,55.85,expense
+2026-03-08,Bills,Phone Bill,61.8,expense
+2026-04-11,Shopping,Clothes,155.89,expense
+2026-01-12,Bills,Electricity Bill,170.15,expense
+2026-08-01,Entertainment,Games,143.83,expense
+2026-04-04,Food,Coffee,6.62,expense
+2026-02-13,Bills,Internet Bill,77.72,expense
+2026-02-16,Bills,Electricity Bill,70.17,expense
+2026-01-13,Bills,Phone Bill,147.57,expense
+2026-07-11,Shopping,Online Shopping,61.75,expense
+2026-05-23,Entertainment,Subscription,126.17,expense
+2026-07-31,Food,Dinner,5.6,expense
+2026-02-11,Shopping,Online Shopping,270.7,expense
+2026-02-19,Transport,MRT,8.0,expense
+2026-08-12,Shopping,Clothes,297.66,expense
+2026-01-04,Food,Dinner,22.16,expense
+2026-08-21,Bills,Phone Bill,39.76,expense
+2026-02-23,Bills,Electricity Bill,116.76,expense
+2026-01-29,Shopping,Clothes,180.53,expense
+2026-04-27,Shopping,Online Shopping,177.48,expense
+2026-01-05,Entertainment,Subscription,107.83,expense
+2026-02-12,Bills,Phone Bill,23.9,expense
+2026-04-15,Bills,Internet Bill,45.98,expense
+2026-02-04,Transport,MRT,15.57,expense
+2026-04-14,Shopping,Online Shopping,30.47,expense
+2026-08-31,Shopping,Electronics,102.8,expense
+2026-07-19,Transport,Taxi,28.04,expense
+2026-07-29,Transport,Taxi,14.23,expense
+2026-08-25,Food,Coffee,19.1,expense
+2026-08-23,Entertainment,Games,147.84,expense
+2026-06-03,Entertainment,Movie,46.27,expense
+2026-03-17,Transport,Grab,21.69,expense
+2026-05-12,Entertainment,Subscription,15.83,expense
+2026-01-30,Food,Coffee,29.64,expense
+2026-02-17,Transport,Grab,5.01,expense
+2026-07-03,Bills,Internet Bill,116.39,expense
+2026-01-25,Transport,MRT,20.46,expense
+2026-03-03,Entertainment,Games,86.47,expense
+2026-04-27,Entertainment,Games,88.61,expense
+2026-07-28,Entertainment,Games,147.88,expense
+2026-05-17,Bills,Electricity Bill,101.8,expense
+2026-03-05,Entertainment,Games,22.56,expense
+2026-08-21,Transport,Taxi,3.46,expense
+2026-04-05,Bills,Phone Bill,132.34,expense
+2026-05-03,Food,Dinner,31.97,expense
+2026-01-06,Food,Groceries,7.11,expense
+2026-05-01,Shopping,Online Shopping,150.13,expense
+2026-05-31,Entertainment,Subscription,14.85,expense
+2026-07-01,Transport,Taxi,9.75,expense
+2026-02-22,Entertainment,Games,139.29,expense
+2026-04-25,Transport,Taxi,7.66,expense
+2026-07-21,Shopping,Online Shopping,41.55,expense
+2026-08-14,Entertainment,Games,110.48,expense
+2026-01-23,Shopping,Online Shopping,237.15,expense
+2026-01-01,Bills,Phone Bill,142.97,expense
+2026-04-10,Bills,Internet Bill,154.01,expense
+2026-01-22,Transport,Bus,13.08,expense
+2026-01-22,Transport,Grab,22.26,expense
+2026-04-30,Food,Lunch,30.59,expense
+2026-05-10,Bills,Phone Bill,171.52,expense
+2026-04-03,Entertainment,Movie,116.08,expense
+2026-05-27,Bills,Internet Bill,158.99,expense
+2026-05-19,Entertainment,Games,141.67,expense
+2026-03-19,Food,Dinner,33.99,expense
+2026-06-03,Food,Dinner,18.69,expense
+2026-01-15,Bills,Electricity Bill,151.97,expense
+2026-01-01,Transport,Grab,8.59,expense
+2026-04-09,Shopping,Clothes,298.72,expense
+2026-06-18,Food,Dinner,21.26,expense
+2026-02-09,Shopping,Online Shopping,274.11,expense
+2026-03-17,Shopping,Electronics,20.76,expense
+2026-04-03,Entertainment,Games,18.15,expense
+2026-06-02,Transport,MRT,10.7,expense
+2026-04-20,Shopping,Online Shopping,215.68,expense
+2026-03-14,Bills,Electricity Bill,168.3,expense
+2026-08-03,Entertainment,Games,145.64,expense
+2026-06-12,Bills,Phone Bill,147.13,expense
+2026-08-18,Shopping,Online Shopping,33.69,expense
+2026-06-19,Transport,MRT,20.96,expense
+2026-05-09,Shopping,Online Shopping,118.25,expense
+2026-04-20,Shopping,Electronics,38.1,expense
+2026-03-28,Food,Lunch,13.44,expense
+2026-03-20,Transport,Grab,2.82,expense
+2026-04-20,Transport,Grab,6.57,expense
+2026-05-12,Food,Dinner,40.5,expense
+2026-04-20,Food,Groceries,25.36,expense
+2026-06-11,Food,Groceries,48.11,expense
+2026-05-30,Shopping,Electronics,83.35,expense
+2026-01-08,Food,Lunch,25.9,expense
+2026-06-29,Entertainment,Movie,72.39,expense
+2026-05-24,Shopping,Online Shopping,230.54,expense
+2026-03-05,Food,Dinner,24.42,expense
+2026-02-22,Bills,Internet Bill,66.09,expense
+2026-02-27,Food,Lunch,21.09,expense
+2026-02-19,Entertainment,Subscription,117.95,expense
+2026-01-22,Food,Groceries,6.63,expense
+2026-04-15,Bills,Phone Bill,46.8,expense
+2026-05-19,Transport,Grab,27.54,expense
+2026-01-25,Transport,Bus,15.08,expense
+2026-07-14,Transport,Bus,3.86,expense
+2026-06-04,Bills,Internet Bill,157.69,expense
+2026-05-28,Entertainment,Subscription,94.25,expense
+2026-06-28,Bills,Internet Bill,128.8,expense
+2026-05-13,Food,Dinner,34.31,expense
+2026-02-11,Shopping,Online Shopping,171.25,expense
+2026-06-29,Transport,Bus,14.87,expense
+2026-06-05,Bills,Electricity Bill,165.91,expense
+2026-06-26,Transport,Grab,27.11,expense
+2026-01-31,Transport,Grab,18.12,expense
+2026-06-11,Entertainment,Movie,55.13,expense
+2026-08-31,Food,Groceries,48.6,expense
+2026-07-22,Entertainment,Games,75.99,expense
+2026-01-07,Shopping,Electronics,226.61,expense
+2026-02-17,Bills,Electricity Bill,191.09,expense
+2026-08-04,Bills,Phone Bill,96.68,expense
+2026-06-22,Shopping,Online Shopping,39.41,expense
+2026-05-12,Bills,Phone Bill,78.68,expense
+2026-04-28,Bills,Electricity Bill,110.06,expense
+2026-05-31,Food,Groceries,46.42,expense
+2026-03-19,Transport,MRT,21.66,expense
+2026-01-02,Entertainment,Games,89.52,expense
+2026-03-21,Food,Dinner,18.59,expense
+2026-04-24,Food,Groceries,21.47,expense
+2026-02-22,Food,Coffee,47.01,expense
+2026-06-20,Entertainment,Games,79.63,expense
+2026-08-30,Food,Groceries,8.86,expense
+2026-06-12,Transport,Taxi,14.51,expense
+2026-07-16,Entertainment,Games,111.73,expense
+2026-06-27,Shopping,Online Shopping,61.42,expense
+2026-05-23,Bills,Electricity Bill,177.42,expense
+2026-07-31,Entertainment,Subscription,98.1,expense
+2026-03-26,Shopping,Online Shopping,151.92,expense
+2026-04-30,Shopping,Electronics,45.01,expense
+2026-06-20,Bills,Electricity Bill,35.47,expense
+2026-07-07,Transport,Grab,27.02,expense
+2026-03-31,Bills,Electricity Bill,88.54,expense
+2026-08-30,Bills,Internet Bill,161.28,expense
+2026-05-19,Entertainment,Subscription,101.94,expense
+2026-03-28,Entertainment,Movie,60.47,expense
+2026-05-11,Transport,MRT,26.81,expense
+2026-06-19,Entertainment,Games,12.54,expense
+2026-08-23,Transport,Grab,26.97,expense
+2026-04-12,Food,Groceries,43.13,expense
+2026-07-11,Bills,Internet Bill,102.85,expense
+2026-08-15,Entertainment,Movie,74.62,expense
+2026-07-08,Transport,MRT,9.57,expense
+2026-08-08,Food,Groceries,24.39,expense
+2026-07-30,Entertainment,Subscription,51.43,expense
+2026-04-20,Transport,Taxi,16.14,expense
+2026-08-14,Bills,Internet Bill,144.55,expense
+2026-05-31,Entertainment,Subscription,33.41,expense
+2026-03-03,Bills,Phone Bill,121.47,expense
+2026-03-10,Shopping,Clothes,161.03,expense
+2026-06-08,Shopping,Clothes,195.35,expense
+2026-03-18,Shopping,Clothes,163.84,expense
+2026-08-12,Transport,MRT,26.76,expense
+2026-08-31,Entertainment,Games,11.34,expense
+2026-03-04,Transport,Taxi,21.96,expense
+2026-07-07,Transport,Bus,4.55,expense
+2026-04-05,Food,Dinner,40.81,expense
+2026-05-18,Food,Lunch,19.16,expense
+2026-07-18,Shopping,Online Shopping,172.38,expense
+2026-03-13,Transport,MRT,29.25,expense
+2026-04-16,Food,Coffee,25.43,expense
+2026-02-12,Shopping,Electronics,234.85,expense
+2026-04-06,Transport,MRT,20.99,expense
+2026-04-14,Entertainment,Games,72.37,expense
+2026-08-18,Entertainment,Movie,15.24,expense
+2026-02-21,Bills,Phone Bill,41.51,expense
+2026-05-12,Entertainment,Movie,65.26,expense
+2026-02-16,Bills,Electricity Bill,153.89,expense
+2026-05-01,Transport,Taxi,28.99,expense
+2026-02-16,Entertainment,Movie,25.17,expense
+2026-01-23,Bills,Internet Bill,199.86,expense
+2026-06-26,Shopping,Electronics,281.75,expense
+2026-06-17,Food,Groceries,21.5,expense
+2026-04-21,Bills,Electricity Bill,153.13,expense
+2026-05-20,Bills,Internet Bill,194.33,expense
+2026-03-13,Entertainment,Movie,32.09,expense
+2026-08-24,Food,Groceries,31.33,expense
+2026-08-20,Entertainment,Subscription,38.3,expense
+2026-02-01,Shopping,Clothes,223.36,expense
+2026-04-20,Shopping,Online Shopping,246.03,expense
+2026-04-09,Transport,Taxi,12.33,expense
+2026-02-11,Bills,Electricity Bill,152.28,expense
+2026-02-01,Bills,Phone Bill,51.86,expense
+2026-06-07,Entertainment,Movie,37.21,expense
+2026-05-25,Transport,MRT,17.88,expense
+2026-05-26,Bills,Phone Bill,101.99,expense
+2026-05-22,Entertainment,Games,101.7,expense
+2026-02-08,Food,Dinner,5.51,expense
+2026-01-05,Transport,Bus,1.07,expense
+2026-03-11,Entertainment,Movie,114.92,expense
+2026-06-26,Food,Groceries,29.34,expense
+2026-03-03,Entertainment,Games,68.39,expense
+2026-05-04,Transport,Grab,15.35,expense
+2026-02-07,Bills,Phone Bill,119.96,expense
+2026-07-09,Food,Groceries,45.01,expense
+2026-07-21,Transport,Taxi,12.19,expense
+2026-07-06,Transport,Grab,14.05,expense
+2026-08-26,Entertainment,Games,43.05,expense
+2026-05-22,Shopping,Electronics,31.19,expense
+2026-07-09,Shopping,Clothes,227.49,expense
+2026-01-18,Food,Groceries,48.81,expense
+2026-06-09,Entertainment,Movie,107.46,expense
+2026-06-09,Bills,Internet Bill,179.08,expense
+2026-03-22,Food,Coffee,41.42,expense
+2026-01-02,Transport,Taxi,26.41,expense
+2026-01-05,Shopping,Online Shopping,98.72,expense
+2026-06-24,Shopping,Clothes,282.32,expense
+2026-04-04,Shopping,Electronics,32.06,expense
+2026-06-23,Entertainment,Games,90.79,expense
+2026-04-02,Bills,Internet Bill,44.52,expense
+2026-04-11,Shopping,Clothes,240.41,expense
+2026-05-14,Entertainment,Movie,40.31,expense
+2026-05-22,Shopping,Clothes,24.78,expense
+2026-04-02,Entertainment,Subscription,94.98,expense
+2026-01-27,Transport,Bus,28.35,expense
+2026-08-16,Food,Dinner,24.44,expense
+2026-08-28,Food,Coffee,43.57,expense
+2026-07-15,Shopping,Clothes,138.78,expense
+2026-03-13,Transport,Bus,1.19,expense
+2026-08-05,Food,Groceries,49.31,expense
+2026-07-24,Entertainment,Subscription,61.12,expense
+2026-03-31,Food,Dinner,14.06,expense
+2026-03-31,Bills,Electricity Bill,128.2,expense
+2026-06-01,Bills,Phone Bill,57.62,expense
+2026-07-21,Bills,Internet Bill,28.12,expense
+2026-01-05,Entertainment,Movie,68.32,expense
+2026-07-30,Shopping,Electronics,238.4,expense
+2026-03-23,Shopping,Clothes,100.13,expense
+2026-03-08,Shopping,Clothes,217.46,expense
+2026-07-06,Shopping,Electronics,193.68,expense
+2026-06-06,Entertainment,Movie,37.72,expense
+2026-01-26,Entertainment,Movie,110.38,expense
+2026-06-01,Entertainment,Games,149.03,expense
+2026-08-09,Bills,Internet Bill,58.47,expense
+2026-04-26,Transport,Taxi,11.38,expense
+2026-06-18,Shopping,Electronics,281.45,expense
+2026-03-04,Bills,Electricity Bill,40.87,expense
+2026-03-17,Food,Lunch,28.74,expense
+2026-08-28,Transport,Bus,4.54,expense
+2026-01-04,Entertainment,Movie,71.59,expense
+2026-05-24,Food,Groceries,45.12,expense
+2026-01-16,Shopping,Online Shopping,33.83,expense
+2026-07-08,Bills,Internet Bill,182.61,expense
+2026-04-12,Bills,Electricity Bill,82.37,expense
+2026-07-29,Food,Dinner,7.45,expense
+2026-08-21,Food,Lunch,7.33,expense
+2026-08-09,Shopping,Clothes,289.85,expense
+2026-03-31,Food,Dinner,6.9,expense
+2026-07-04,Transport,Grab,24.65,expense
+2026-01-05,Food,Coffee,38.66,expense
+2026-02-20,Shopping,Online Shopping,189.8,expense
+2026-08-01,Shopping,Online Shopping,82.97,expense
+2026-01-16,Transport,MRT,28.21,expense
+2026-07-03,Entertainment,Movie,20.86,expense
+2026-06-24,Food,Dinner,5.08,expense
+2026-03-16,Entertainment,Games,64.45,expense
+2026-05-11,Transport,Bus,13.29,expense
+2026-06-13,Shopping,Clothes,176.34,expense
+2026-03-11,Food,Coffee,17.07,expense
+2026-02-27,Entertainment,Movie,98.86,expense
+2026-04-23,Food,Groceries,21.62,expense
+2026-04-16,Transport,MRT,7.62,expense
+2026-04-15,Transport,Taxi,23.26,expense
+2026-03-30,Shopping,Electronics,110.16,expense
+2026-08-02,Bills,Internet Bill,90.64,expense
+2026-04-24,Shopping,Clothes,199.47,expense
+2026-08-25,Shopping,Online Shopping,180.07,expense
+2026-05-06,Transport,Taxi,3.58,expense
+2026-04-30,Food,Groceries,17.7,expense
+2026-02-26,Entertainment,Subscription,31.13,expense
+2026-07-09,Transport,Bus,8.81,expense
+2026-07-19,Bills,Electricity Bill,21.37,expense
+2026-01-26,Food,Lunch,49.71,expense
+2026-08-22,Transport,Grab,24.28,expense
+2026-01-18,Entertainment,Subscription,50.31,expense
+2026-04-11,Food,Groceries,39.09,expense
+2026-03-10,Entertainment,Games,29.24,expense
+2026-01-30,Entertainment,Subscription,33.27,expense
+2026-02-02,Entertainment,Movie,91.57,expense
+2026-08-09,Entertainment,Subscription,65.07,expense
+2026-07-15,Transport,Bus,4.65,expense
+2026-04-14,Bills,Electricity Bill,52.35,expense
+2026-07-29,Food,Groceries,48.1,expense
+2026-06-19,Bills,Electricity Bill,131.53,expense
+2026-07-13,Bills,Internet Bill,192.68,expense
+2026-05-22,Bills,Electricity Bill,163.18,expense
+2026-07-30,Transport,Taxi,8.29,expense
+2026-07-22,Shopping,Online Shopping,236.23,expense
+2026-03-25,Entertainment,Games,10.86,expense
+2026-01-07,Transport,Taxi,27.79,expense
+2026-03-29,Food,Lunch,9.24,expense
+2026-08-03,Bills,Internet Bill,183.15,expense
+2026-01-28,Food,Lunch,27.24,expense
+2026-02-22,Shopping,Electronics,279.5,expense
+2026-06-02,Bills,Phone Bill,94.05,expense
+2026-07-16,Food,Lunch,28.51,expense
+2026-04-12,Entertainment,Subscription,64.21,expense
+2026-06-30,Shopping,Clothes,267.61,expense
+2026-07-03,Entertainment,Movie,77.9,expense
+2026-05-08,Entertainment,Games,126.15,expense
+2026-08-06,Bills,Electricity Bill,193.14,expense
+2026-08-07,Food,Coffee,47.92,expense
+2026-03-31,Food,Groceries,30.4,expense
+2026-01-31,Shopping,Electronics,219.6,expense
+2026-08-20,Transport,Bus,6.9,expense
+2026-06-28,Shopping,Electronics,64.73,expense
+2026-05-01,Shopping,Clothes,175.18,expense
+2026-04-02,Transport,Taxi,12.38,expense
+2026-02-05,Food,Groceries,35.5,expense
+2026-08-06,Shopping,Clothes,21.16,expense
+2026-02-26,Transport,Grab,24.03,expense
+2026-04-14,Bills,Electricity Bill,156.94,expense
+2026-07-17,Food,Coffee,24.92,expense
+2026-03-18,Bills,Phone Bill,179.72,expense
+2026-07-07,Shopping,Online Shopping,293.63,expense
+2026-01-16,Shopping,Online Shopping,248.75,expense
+2026-08-14,Food,Coffee,5.52,expense
+2026-07-04,Bills,Phone Bill,197.31,expense
+2026-01-08,Bills,Phone Bill,126.86,expense
+2026-06-06,Shopping,Online Shopping,91.77,expense
+2026-01-08,Transport,Bus,29.64,expense
+2026-06-18,Shopping,Online Shopping,119.76,expense
+2026-06-25,Entertainment,Games,26.35,expense
+2026-07-29,Shopping,Electronics,298.25,expense
+2026-04-22,Bills,Phone Bill,184.21,expense
+2026-02-02,Bills,Phone Bill,153.37,expense
+2026-07-07,Entertainment,Subscription,94.78,expense
+2026-07-11,Transport,Bus,16.91,expense
+2026-08-25,Entertainment,Subscription,41.24,expense
+2026-06-19,Entertainment,Subscription,56.34,expense
+2026-07-29,Entertainment,Movie,124.25,expense
+2026-04-29,Food,Lunch,21.93,expense
+2026-08-14,Entertainment,Games,95.03,expense
+2026-03-14,Entertainment,Games,59.57,expense
+2026-08-10,Entertainment,Subscription,118.64,expense
+2026-01-22,Food,Lunch,46.05,expense
+2026-06-14,Transport,MRT,20.73,expense
+2026-04-12,Shopping,Clothes,127.11,expense
+2026-03-23,Entertainment,Subscription,59.62,expense
+2026-05-15,Bills,Electricity Bill,138.2,expense
+2026-03-17,Bills,Electricity Bill,129.48,expense
+2026-04-09,Transport,MRT,29.77,expense
+2026-01-04,Bills,Electricity Bill,193.74,expense
+2026-05-12,Food,Lunch,31.63,expense
+2026-08-28,Food,Groceries,6.43,expense
+2026-03-25,Shopping,Electronics,122.65,expense
+2026-06-25,Shopping,Online Shopping,24.88,expense
+2026-04-19,Shopping,Electronics,93.94,expense
+2026-05-22,Food,Coffee,16.13,expense
+2026-03-22,Bills,Internet Bill,118.71,expense
+2026-01-03,Food,Lunch,22.22,expense
+2026-08-13,Food,Dinner,44.71,expense
+2026-08-20,Food,Dinner,42.63,expense
+2026-08-29,Food,Dinner,31.13,expense
+2026-07-06,Transport,Grab,17.43,expense
+2026-06-17,Transport,Bus,24.99,expense
+2026-01-09,Food,Groceries,25.91,expense
+2026-06-25,Bills,Internet Bill,36.75,expense
+2026-08-25,Transport,Taxi,24.93,expense
+2026-01-30,Bills,Internet Bill,194.15,expense
+2026-01-29,Shopping,Electronics,51.5,expense
+2026-04-25,Bills,Phone Bill,122.46,expense
+2026-07-21,Bills,Phone Bill,36.8,expense
+2026-03-26,Bills,Phone Bill,26.78,expense
+2026-05-03,Bills,Phone Bill,78.69,expense
+2026-02-08,Transport,Taxi,26.96,expense
+2026-06-27,Entertainment,Movie,123.3,expense
+2026-04-28,Entertainment,Subscription,24.69,expense
+2026-01-22,Transport,Grab,10.06,expense
+2026-03-09,Shopping,Online Shopping,132.61,expense
+2026-04-22,Transport,Grab,6.09,expense
+2026-06-17,Transport,Bus,20.87,expense
+2026-04-17,Food,Dinner,24.2,expense
+2026-08-21,Food,Coffee,35.76,expense
+2026-05-26,Entertainment,Games,116.07,expense
+2026-03-10,Bills,Internet Bill,67.09,expense
+2026-03-03,Shopping,Online Shopping,92.69,expense
+2026-01-06,Bills,Phone Bill,113.22,expense
+2026-02-12,Transport,MRT,23.4,expense
+2026-01-30,Transport,MRT,4.58,expense
+2026-02-26,Transport,Taxi,6.17,expense
+2026-05-20,Food,Groceries,41.74,expense
+2026-07-03,Shopping,Online Shopping,245.16,expense
+2026-02-23,Transport,Taxi,15.66,expense

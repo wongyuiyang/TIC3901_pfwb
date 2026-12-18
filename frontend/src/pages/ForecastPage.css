@@ -1,0 +1,252 @@
+
+.forecast-guide {
+  margin-top: 32px;
+  padding-bottom: 24px;
+  color: #1f2937;
+}
+
+.forecast-guide .guide-heading {
+  margin-bottom: 20px;
+}
+
+.forecast-guide .guide-heading h2 {
+  margin: 0 0 8px;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.forecast-guide .guide-heading p,
+.forecast-guide .guide-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.forecast-guide .guide-notice {
+  margin-bottom: 20px;
+  padding: 16px 18px;
+  border: 1px solid #bfdbfe;
+  border-radius: 12px;
+  background: #eff6ff;
+  color: #1e40af;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.forecast-guide .guide-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.forecast-guide .guide-card {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgb(15 23 42 / 5%);
+}
+
+.forecast-guide .guide-card h3 {
+  margin: 0 0 12px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.forecast-guide .mae-calculation {
+  margin: 16px 0;
+  padding: 16px;
+  border-radius: 10px;
+  background: #f1f5f9;
+}
+
+.forecast-guide .mae-calculation span {
+  display: block;
+  margin-bottom: 8px;
+  color: #64748b;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
+}
+
+.forecast-guide .mae-calculation strong {
+  display: block;
+  color: #2563eb;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.forecast-guide .mae-calculation p {
+  margin-bottom: 0;
+}
+
+@media (max-width: 760px) {
+  .forecast-guide .guide-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .forecast-guide .guide-card {
+    padding: 18px;
+  }
+}
+
+
+/* Category Forecast */
+.category-forecast {
+  margin-top: 32px;
+  color: #1f2937;
+}
+
+.category-forecast > h2 {
+  margin-bottom: 8px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.category-forecast > p {
+  margin-bottom: 20px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.category-forecast-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.category-forecast-card {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgb(15 23 42 / 5%);
+}
+
+.category-forecast-card h3 {
+  margin: 0 0 14px;
+  color: #64748b;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.category-forecast-card h2 {
+  margin: 0 0 12px;
+  color: #2563eb;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.category-forecast-card p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .category-forecast-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .category-forecast-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Overall Model Comparison */
+
+.model-comparison {
+  margin-top: 25px;
+  color: #1f2937;
+}
+
+.model-comparison > h2,
+.category-forecast > h2 {
+  margin-bottom: 8px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.model-comparison > p,
+.category-forecast > p {
+  margin-bottom: 20px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.model-comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.model-card {
+  padding: 24px;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgb(15 23 42 / 5%);
+}
+
+.model-card h3 {
+  margin: 0 0 16px;
+  color: #64748b;
+  font-size: 15px;
+}
+
+.model-card h2 {
+  margin: 0 0 12px;
+  color: #2563eb;
+  font-size: 25px;
+}
+
+.model-card p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* Category Model Comparison */
+
+.category-model-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.category-model-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.category-model-row strong {
+  font-size: 13px;
+}
+
+.category-model-row p {
+  margin: 5px 0 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+@media (max-width: 900px) {
+  .model-comparison-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .model-comparison-grid {
+    grid-template-columns: 1fr;
+  }
+}

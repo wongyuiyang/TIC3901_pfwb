@@ -1,0 +1,23 @@
+description,amount,category
+McDonald's,8.50,Food
+KFC,12.50,Food
+Starbucks,7.20,Food
+Grab Food,15.80,Food
+NTUC FairPrice,52.30,Groceries
+Cold Storage,85.40,Groceries
+Sheng Siong,43.20,Groceries
+Grab Transport,15.20,Transport
+SMRT,2.10,Transport
+SBS Transit,1.90,Transport
+Shell Petrol,80.00,Transport
+Netflix,17.98,Entertainment
+Spotify,11.98,Entertainment
+Golden Village,15.00,Entertainment
+Steam Games,49.90,Entertainment
+IKEA,120.00,Shopping
+Uniqlo,59.90,Shopping
+Amazon,45.00,Shopping
+Monthly Rent,1200.00,Rent
+HDB Rent,1100.00,Rent
+Salary,3500.00,Income
+Company Salary,3800.00,Income

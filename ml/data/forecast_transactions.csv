@@ -1,0 +1,419 @@
+user_id,transaction_date,description,amount,transaction_type,category
+1,2025-10-01,Monthly Salary,3500.0,income,Salary
+1,2025-10-01,Bus,5.92,expense,Transport
+1,2025-10-02,Movie,29.21,expense,Entertainment
+1,2025-10-03,Lunch,16.22,expense,Food
+1,2025-10-04,Coffee,21.19,expense,Food
+1,2025-10-04,MRT,13.17,expense,Transport
+1,2025-10-05,MRT,8.08,expense,Transport
+1,2025-10-06,Lunch,19.59,expense,Food
+1,2025-10-08,Phone Bill,45.0,expense,Bills
+1,2025-10-08,Shoes,161.42,expense,Shopping
+1,2025-10-10,Bus,5.35,expense,Transport
+1,2025-10-12,Fast Food,10.4,expense,Food
+1,2025-10-13,Lunch,9.58,expense,Food
+1,2025-10-13,Bus,8.42,expense,Transport
+1,2025-10-13,Online Shopping,66.15,expense,Shopping
+1,2025-10-15,Utilities,109.8,expense,Bills
+1,2025-10-15,Restaurant,13.57,expense,Food
+1,2025-10-16,Fast Food,6.82,expense,Food
+1,2025-10-16,MRT,4.45,expense,Transport
+1,2025-10-18,Restaurant,22.22,expense,Food
+1,2025-10-18,Taxi,3.83,expense,Transport
+1,2025-10-19,Bus,8.96,expense,Transport
+1,2025-10-20,Taxi,14.19,expense,Transport
+1,2025-10-22,Dinner,15.79,expense,Food
+1,2025-10-22,Concert,46.76,expense,Entertainment
+1,2025-10-23,Coffee,22.57,expense,Food
+1,2025-10-23,Movie,20.57,expense,Entertainment
+1,2025-10-24,Lunch,24.56,expense,Food
+1,2025-10-25,Taxi,15.96,expense,Transport
+1,2025-10-26,Dinner,19.26,expense,Food
+1,2025-10-28,Restaurant,9.6,expense,Food
+1,2025-10-28,MRT,13.33,expense,Transport
+1,2025-10-28,Clothes,183.92,expense,Shopping
+1,2025-10-29,Dinner,10.57,expense,Food
+1,2025-10-31,Lunch,6.94,expense,Food
+1,2025-11-01,Monthly Salary,3500.0,income,Salary
+1,2025-11-02,Coffee,21.01,expense,Food
+1,2025-11-02,MRT,5.04,expense,Transport
+1,2025-11-03,Dinner,22.49,expense,Food
+1,2025-11-03,Taxi,3.57,expense,Transport
+1,2025-11-04,Lunch,23.53,expense,Food
+1,2025-11-05,Fast Food,23.05,expense,Food
+1,2025-11-05,MRT,17.76,expense,Transport
+1,2025-11-06,Fast Food,18.93,expense,Food
+1,2025-11-07,Dinner,10.93,expense,Food
+1,2025-11-08,Phone Bill,45.0,expense,Bills
+1,2025-11-08,Taxi,9.63,expense,Transport
+1,2025-11-09,Restaurant,6.6,expense,Food
+1,2025-11-09,Taxi,3.09,expense,Transport
+1,2025-11-10,Movie,42.25,expense,Entertainment
+1,2025-11-12,Bus,4.09,expense,Transport
+1,2025-11-13,Clothes,42.45,expense,Shopping
+1,2025-11-14,Coffee,22.62,expense,Food
+1,2025-11-15,Utilities,113.35,expense,Bills
+1,2025-11-16,Restaurant,10.99,expense,Food
+1,2025-11-17,Lunch,19.85,expense,Food
+1,2025-11-17,Bus,11.68,expense,Transport
+1,2025-11-18,Bus,6.02,expense,Transport
+1,2025-11-18,Entertainment,68.91,expense,Entertainment
+1,2025-11-19,Coffee,20.42,expense,Food
+1,2025-11-20,Clothes,190.66,expense,Shopping
+1,2025-11-21,Lunch,21.69,expense,Food
+1,2025-11-22,Lunch,22.98,expense,Food
+1,2025-11-22,MRT,12.67,expense,Transport
+1,2025-11-24,Dinner,24.52,expense,Food
+1,2025-11-24,Concert,65.86,expense,Entertainment
+1,2025-11-25,Dinner,10.34,expense,Food
+1,2025-11-26,Bus,7.59,expense,Transport
+1,2025-11-27,Dinner,12.97,expense,Food
+1,2025-11-27,MRT,17.47,expense,Transport
+1,2025-11-28,Restaurant,11.62,expense,Food
+1,2025-11-28,Bus,4.86,expense,Transport
+1,2025-11-29,Fast Food,11.91,expense,Food
+1,2025-11-30,Restaurant,8.8,expense,Food
+1,2025-11-30,Bus,2.03,expense,Transport
+1,2025-12-01,Monthly Salary,3500.0,income,Salary
+1,2025-12-02,Coffee,17.46,expense,Food
+1,2025-12-03,Fast Food,11.52,expense,Food
+1,2025-12-06,Restaurant,17.13,expense,Food
+1,2025-12-06,Bus,9.07,expense,Transport
+1,2025-12-08,Phone Bill,45.0,expense,Bills
+1,2025-12-08,Restaurant,11.7,expense,Food
+1,2025-12-09,Dinner,7.95,expense,Food
+1,2025-12-09,Bus,11.78,expense,Transport
+1,2025-12-11,Dinner,18.12,expense,Food
+1,2025-12-11,MRT,14.45,expense,Transport
+1,2025-12-13,Dinner,21.03,expense,Food
+1,2025-12-15,Utilities,100.19,expense,Bills
+1,2025-12-16,Coffee,20.04,expense,Food
+1,2025-12-17,Dinner,10.49,expense,Food
+1,2025-12-17,Bus,5.75,expense,Transport
+1,2025-12-18,Dinner,9.63,expense,Food
+1,2025-12-19,Restaurant,14.32,expense,Food
+1,2025-12-19,Bus,8.23,expense,Transport
+1,2025-12-20,Restaurant,12.61,expense,Food
+1,2025-12-20,Bus,6.78,expense,Transport
+1,2025-12-23,Fast Food,19.48,expense,Food
+1,2025-12-24,Fast Food,16.84,expense,Food
+1,2025-12-25,Bus,8.07,expense,Transport
+1,2025-12-27,Lunch,14.41,expense,Food
+1,2025-12-27,Online Shopping,68.12,expense,Shopping
+1,2025-12-28,MRT,17.19,expense,Transport
+1,2025-12-28,Games,30.51,expense,Entertainment
+1,2025-12-29,Lunch,16.28,expense,Food
+1,2025-12-29,Taxi,6.1,expense,Transport
+1,2025-12-31,Restaurant,5.51,expense,Food
+1,2025-12-31,Taxi,16.53,expense,Transport
+1,2026-01-01,Monthly Salary,3500.0,income,Salary
+1,2026-01-01,Restaurant,18.81,expense,Food
+1,2026-01-03,Bus,12.58,expense,Transport
+1,2026-01-03,Online Shopping,32.15,expense,Shopping
+1,2026-01-04,Fast Food,24.22,expense,Food
+1,2026-01-05,Restaurant,24.31,expense,Food
+1,2026-01-05,Taxi,14.39,expense,Transport
+1,2026-01-06,MRT,15.29,expense,Transport
+1,2026-01-07,Fast Food,16.4,expense,Food
+1,2026-01-08,Phone Bill,45.0,expense,Bills
+1,2026-01-08,Fast Food,9.24,expense,Food
+1,2026-01-09,MRT,10.27,expense,Transport
+1,2026-01-10,Restaurant,20.16,expense,Food
+1,2026-01-11,MRT,8.47,expense,Transport
+1,2026-01-12,Restaurant,15.62,expense,Food
+1,2026-01-13,Bus,5.69,expense,Transport
+1,2026-01-15,Utilities,109.54,expense,Bills
+1,2026-01-15,Restaurant,24.53,expense,Food
+1,2026-01-16,Dinner,12.22,expense,Food
+1,2026-01-16,Taxi,10.55,expense,Transport
+1,2026-01-18,Lunch,16.48,expense,Food
+1,2026-01-19,Fast Food,7.28,expense,Food
+1,2026-01-19,Bus,3.19,expense,Transport
+1,2026-01-19,Games,67.72,expense,Entertainment
+1,2026-01-20,MRT,3.9,expense,Transport
+1,2026-01-21,Taxi,8.09,expense,Transport
+1,2026-01-23,MRT,12.01,expense,Transport
+1,2026-01-24,Restaurant,6.5,expense,Food
+1,2026-01-24,Bus,13.03,expense,Transport
+1,2026-01-24,Concert,60.95,expense,Entertainment
+1,2026-01-27,Restaurant,9.5,expense,Food
+1,2026-01-27,Bus,15.23,expense,Transport
+1,2026-01-27,Shoes,164.75,expense,Shopping
+1,2026-01-29,Fast Food,23.85,expense,Food
+1,2026-01-30,Fast Food,19.69,expense,Food
+1,2026-01-30,Shoes,193.52,expense,Shopping
+1,2026-02-01,Monthly Salary,3500.0,income,Salary
+1,2026-02-01,Lunch,20.26,expense,Food
+1,2026-02-01,Taxi,12.42,expense,Transport
+1,2026-02-03,Coffee,11.42,expense,Food
+1,2026-02-03,MRT,7.28,expense,Transport
+1,2026-02-05,Coffee,7.32,expense,Food
+1,2026-02-06,Restaurant,14.24,expense,Food
+1,2026-02-06,Taxi,7.79,expense,Transport
+1,2026-02-07,Taxi,4.1,expense,Transport
+1,2026-02-08,Phone Bill,45.0,expense,Bills
+1,2026-02-08,Lunch,24.46,expense,Food
+1,2026-02-11,Coffee,15.18,expense,Food
+1,2026-02-11,Bus,17.68,expense,Transport
+1,2026-02-12,Restaurant,15.16,expense,Food
+1,2026-02-14,Bus,15.4,expense,Transport
+1,2026-02-15,Utilities,114.61,expense,Bills
+1,2026-02-15,Fast Food,11.9,expense,Food
+1,2026-02-16,Dinner,24.62,expense,Food
+1,2026-02-16,Bus,5.74,expense,Transport
+1,2026-02-16,Entertainment,60.84,expense,Entertainment
+1,2026-02-18,Online Shopping,177.85,expense,Shopping
+1,2026-02-19,Restaurant,23.21,expense,Food
+1,2026-02-19,MRT,8.56,expense,Transport
+1,2026-02-20,Coffee,11.77,expense,Food
+1,2026-02-22,Movie,30.26,expense,Entertainment
+1,2026-02-23,MRT,13.95,expense,Transport
+1,2026-02-25,MRT,6.69,expense,Transport
+1,2026-02-26,Restaurant,18.64,expense,Food
+1,2026-02-26,MRT,3.26,expense,Transport
+1,2026-02-27,Restaurant,7.86,expense,Food
+1,2026-02-28,Fast Food,23.02,expense,Food
+1,2026-03-01,Monthly Salary,3500.0,income,Salary
+1,2026-03-01,Restaurant,10.98,expense,Food
+1,2026-03-02,Fast Food,22.07,expense,Food
+1,2026-03-02,Bus,11.15,expense,Transport
+1,2026-03-03,Fast Food,10.49,expense,Food
+1,2026-03-04,Restaurant,19.9,expense,Food
+1,2026-03-05,Coffee,9.38,expense,Food
+1,2026-03-05,Bus,12.84,expense,Transport
+1,2026-03-07,Fast Food,5.67,expense,Food
+1,2026-03-08,Phone Bill,45.0,expense,Bills
+1,2026-03-08,Fast Food,8.51,expense,Food
+1,2026-03-08,Taxi,16.02,expense,Transport
+1,2026-03-09,Dinner,10.14,expense,Food
+1,2026-03-10,MRT,9.49,expense,Transport
+1,2026-03-10,Shoes,176.22,expense,Shopping
+1,2026-03-12,Taxi,3.98,expense,Transport
+1,2026-03-13,Fast Food,21.45,expense,Food
+1,2026-03-14,Restaurant,11.56,expense,Food
+1,2026-03-15,Utilities,98.57,expense,Bills
+1,2026-03-15,Movie,34.78,expense,Entertainment
+1,2026-03-16,Lunch,9.7,expense,Food
+1,2026-03-20,Fast Food,24.01,expense,Food
+1,2026-03-21,Coffee,6.21,expense,Food
+1,2026-03-21,MRT,17.18,expense,Transport
+1,2026-03-22,Restaurant,24.42,expense,Food
+1,2026-03-22,Bus,5.9,expense,Transport
+1,2026-03-23,Restaurant,9.14,expense,Food
+1,2026-03-23,MRT,7.26,expense,Transport
+1,2026-03-24,Dinner,24.75,expense,Food
+1,2026-03-25,Bus,14.64,expense,Transport
+1,2026-03-26,Lunch,7.54,expense,Food
+1,2026-03-27,Coffee,15.26,expense,Food
+1,2026-03-27,Taxi,5.54,expense,Transport
+1,2026-03-29,Fast Food,21.95,expense,Food
+1,2026-03-30,Lunch,11.44,expense,Food
+1,2026-03-30,MRT,6.4,expense,Transport
+1,2026-03-31,Restaurant,15.61,expense,Food
+1,2026-04-01,Monthly Salary,3500.0,income,Salary
+1,2026-04-02,Bus,16.21,expense,Transport
+1,2026-04-03,Lunch,11.25,expense,Food
+1,2026-04-03,Bus,7.99,expense,Transport
+1,2026-04-04,Lunch,6.86,expense,Food
+1,2026-04-04,Taxi,7.96,expense,Transport
+1,2026-04-04,Concert,58.55,expense,Entertainment
+1,2026-04-05,Fast Food,22.36,expense,Food
+1,2026-04-06,Restaurant,15.15,expense,Food
+1,2026-04-06,Bus,5.59,expense,Transport
+1,2026-04-07,Coffee,16.48,expense,Food
+1,2026-04-08,Phone Bill,45.0,expense,Bills
+1,2026-04-08,Concert,16.88,expense,Entertainment
+1,2026-04-09,Coffee,23.43,expense,Food
+1,2026-04-10,Taxi,12.13,expense,Transport
+1,2026-04-10,Shoes,93.95,expense,Shopping
+1,2026-04-11,Coffee,19.43,expense,Food
+1,2026-04-12,Dinner,20.09,expense,Food
+1,2026-04-12,MRT,6.35,expense,Transport
+1,2026-04-13,Coffee,9.31,expense,Food
+1,2026-04-15,Utilities,88.82,expense,Bills
+1,2026-04-15,MRT,6.82,expense,Transport
+1,2026-04-16,Coffee,7.4,expense,Food
+1,2026-04-17,Dinner,15.01,expense,Food
+1,2026-04-18,MRT,9.36,expense,Transport
+1,2026-04-18,Online Shopping,127.88,expense,Shopping
+1,2026-04-19,Concert,26.17,expense,Entertainment
+1,2026-04-21,Lunch,9.87,expense,Food
+1,2026-04-22,Coffee,9.43,expense,Food
+1,2026-04-22,Clothes,120.2,expense,Shopping
+1,2026-04-24,Lunch,7.93,expense,Food
+1,2026-04-24,Taxi,4.45,expense,Transport
+1,2026-04-27,Taxi,7.06,expense,Transport
+1,2026-04-29,Fast Food,14.04,expense,Food
+1,2026-04-29,Bus,3.23,expense,Transport
+1,2026-05-01,Monthly Salary,3500.0,income,Salary
+1,2026-05-02,Bus,10.02,expense,Transport
+1,2026-05-04,Taxi,9.0,expense,Transport
+1,2026-05-05,Coffee,23.36,expense,Food
+1,2026-05-06,Coffee,6.32,expense,Food
+1,2026-05-06,Taxi,8.19,expense,Transport
+1,2026-05-08,Phone Bill,45.0,expense,Bills
+1,2026-05-09,Taxi,17.01,expense,Transport
+1,2026-05-12,Coffee,5.36,expense,Food
+1,2026-05-12,MRT,7.47,expense,Transport
+1,2026-05-13,Bus,15.51,expense,Transport
+1,2026-05-14,Online Shopping,178.99,expense,Shopping
+1,2026-05-15,Utilities,103.89,expense,Bills
+1,2026-05-15,Dinner,21.63,expense,Food
+1,2026-05-16,Fast Food,12.29,expense,Food
+1,2026-05-21,Restaurant,7.77,expense,Food
+1,2026-05-21,Taxi,9.69,expense,Transport
+1,2026-05-23,Fast Food,23.11,expense,Food
+1,2026-05-23,Bus,3.47,expense,Transport
+1,2026-05-25,Fast Food,24.89,expense,Food
+1,2026-05-25,Clothes,172.66,expense,Shopping
+1,2026-05-26,Bus,16.68,expense,Transport
+1,2026-05-28,Dinner,21.7,expense,Food
+1,2026-05-29,Coffee,9.75,expense,Food
+1,2026-05-29,MRT,8.72,expense,Transport
+1,2026-05-30,Fast Food,16.93,expense,Food
+1,2026-05-30,Taxi,11.2,expense,Transport
+1,2026-05-31,Coffee,9.81,expense,Food
+1,2026-06-01,Monthly Salary,3500.0,income,Salary
+1,2026-06-01,Taxi,10.71,expense,Transport
+1,2026-06-02,Fast Food,5.87,expense,Food
+1,2026-06-03,Lunch,11.9,expense,Food
+1,2026-06-04,MRT,7.64,expense,Transport
+1,2026-06-06,Dinner,6.26,expense,Food
+1,2026-06-07,Dinner,22.72,expense,Food
+1,2026-06-07,Bus,10.25,expense,Transport
+1,2026-06-08,Phone Bill,45.0,expense,Bills
+1,2026-06-08,Dinner,10.72,expense,Food
+1,2026-06-08,Online Shopping,76.45,expense,Shopping
+1,2026-06-09,Fast Food,19.87,expense,Food
+1,2026-06-10,Fast Food,12.35,expense,Food
+1,2026-06-11,Fast Food,17.05,expense,Food
+1,2026-06-12,Coffee,11.13,expense,Food
+1,2026-06-13,Lunch,19.54,expense,Food
+1,2026-06-14,Electronics,91.76,expense,Shopping
+1,2026-06-15,Utilities,107.18,expense,Bills
+1,2026-06-15,Taxi,12.85,expense,Transport
+1,2026-06-16,Coffee,12.24,expense,Food
+1,2026-06-16,Shoes,145.44,expense,Shopping
+1,2026-06-17,Lunch,16.48,expense,Food
+1,2026-06-18,Lunch,5.52,expense,Food
+1,2026-06-18,Taxi,8.19,expense,Transport
+1,2026-06-19,Fast Food,9.29,expense,Food
+1,2026-06-20,Dinner,22.06,expense,Food
+1,2026-06-21,Coffee,18.36,expense,Food
+1,2026-06-22,Dinner,19.24,expense,Food
+1,2026-06-23,Lunch,24.7,expense,Food
+1,2026-06-24,Restaurant,12.38,expense,Food
+1,2026-06-25,Coffee,12.96,expense,Food
+1,2026-06-26,Restaurant,6.48,expense,Food
+1,2026-06-27,Taxi,12.24,expense,Transport
+1,2026-06-28,Lunch,21.63,expense,Food
+1,2026-06-29,Taxi,16.32,expense,Transport
+1,2026-07-01,Monthly Salary,3500.0,income,Salary
+1,2026-07-01,Restaurant,17.82,expense,Food
+1,2026-07-03,Lunch,6.62,expense,Food
+1,2026-07-04,Restaurant,13.33,expense,Food
+1,2026-07-05,Coffee,14.66,expense,Food
+1,2026-07-06,Lunch,8.16,expense,Food
+1,2026-07-07,Coffee,19.68,expense,Food
+1,2026-07-08,Phone Bill,45.0,expense,Bills
+1,2026-07-08,Restaurant,7.12,expense,Food
+1,2026-07-08,MRT,6.28,expense,Transport
+1,2026-07-09,Fast Food,22.28,expense,Food
+1,2026-07-11,Restaurant,14.34,expense,Food
+1,2026-07-12,Fast Food,24.33,expense,Food
+1,2026-07-12,Bus,2.78,expense,Transport
+1,2026-07-13,Movie,43.01,expense,Entertainment
+1,2026-07-15,Utilities,96.02,expense,Bills
+1,2026-07-15,Taxi,6.62,expense,Transport
+1,2026-07-16,Restaurant,18.61,expense,Food
+1,2026-07-16,MRT,8.3,expense,Transport
+1,2026-07-18,Lunch,5.78,expense,Food
+1,2026-07-19,Restaurant,7.8,expense,Food
+1,2026-07-21,Fast Food,19.17,expense,Food
+1,2026-07-21,MRT,7.89,expense,Transport
+1,2026-07-23,Fast Food,10.31,expense,Food
+1,2026-07-24,Lunch,16.67,expense,Food
+1,2026-07-24,Taxi,13.54,expense,Transport
+1,2026-07-25,Taxi,17.17,expense,Transport
+1,2026-07-25,Concert,42.22,expense,Entertainment
+1,2026-07-26,Dinner,13.21,expense,Food
+1,2026-07-27,MRT,10.3,expense,Transport
+1,2026-07-28,Fast Food,11.28,expense,Food
+1,2026-07-28,Taxi,7.48,expense,Transport
+1,2026-07-30,Dinner,10.58,expense,Food
+1,2026-07-30,Bus,14.34,expense,Transport
+1,2026-07-31,Fast Food,11.98,expense,Food
+1,2026-08-01,Monthly Salary,3500.0,income,Salary
+1,2026-08-01,Restaurant,12.59,expense,Food
+1,2026-08-02,Bus,17.29,expense,Transport
+1,2026-08-02,Electronics,141.52,expense,Shopping
+1,2026-08-03,Restaurant,10.42,expense,Food
+1,2026-08-04,MRT,12.72,expense,Transport
+1,2026-08-05,Fast Food,11.61,expense,Food
+1,2026-08-08,Phone Bill,45.0,expense,Bills
+1,2026-08-08,Coffee,17.92,expense,Food
+1,2026-08-09,Lunch,23.26,expense,Food
+1,2026-08-09,MRT,16.94,expense,Transport
+1,2026-08-09,Electronics,163.95,expense,Shopping
+1,2026-08-10,Concert,51.92,expense,Entertainment
+1,2026-08-11,Coffee,10.69,expense,Food
+1,2026-08-13,Dinner,19.62,expense,Food
+1,2026-08-13,Concert,66.4,expense,Entertainment
+1,2026-08-15,Utilities,115.88,expense,Bills
+1,2026-08-16,Dinner,14.55,expense,Food
+1,2026-08-16,Electronics,70.04,expense,Shopping
+1,2026-08-17,Taxi,11.17,expense,Transport
+1,2026-08-18,Lunch,14.31,expense,Food
+1,2026-08-18,Taxi,10.04,expense,Transport
+1,2026-08-19,Lunch,17.77,expense,Food
+1,2026-08-21,Restaurant,23.26,expense,Food
+1,2026-08-23,Restaurant,19.08,expense,Food
+1,2026-08-23,Taxi,3.8,expense,Transport
+1,2026-08-24,Restaurant,8.0,expense,Food
+1,2026-08-24,Taxi,9.07,expense,Transport
+1,2026-08-25,Restaurant,13.91,expense,Food
+1,2026-08-25,MRT,10.21,expense,Transport
+1,2026-08-25,Entertainment,58.73,expense,Entertainment
+1,2026-08-26,Lunch,12.92,expense,Food
+1,2026-08-27,Coffee,19.01,expense,Food
+1,2026-08-27,Clothes,197.64,expense,Shopping
+1,2026-08-28,Dinner,20.38,expense,Food
+1,2026-08-29,Fast Food,13.97,expense,Food
+1,2026-08-31,Restaurant,12.86,expense,Food
+1,2026-08-31,MRT,15.36,expense,Transport
+1,2026-09-01,Monthly Salary,3500.0,income,Salary
+1,2026-09-01,Restaurant,13.48,expense,Food
+1,2026-09-02,Dinner,23.75,expense,Food
+1,2026-09-03,Lunch,9.81,expense,Food
+1,2026-09-03,Taxi,2.54,expense,Transport
+1,2026-09-04,Lunch,13.05,expense,Food
+1,2026-09-04,MRT,14.07,expense,Transport
+1,2026-09-05,Taxi,11.22,expense,Transport
+1,2026-09-06,MRT,17.77,expense,Transport
+1,2026-09-07,Restaurant,23.97,expense,Food
+1,2026-09-08,Phone Bill,45.0,expense,Bills
+1,2026-09-08,Fast Food,5.94,expense,Food
+1,2026-09-08,Taxi,12.74,expense,Transport
+1,2026-09-09,Dinner,11.0,expense,Food
+1,2026-09-09,Taxi,9.58,expense,Transport
+1,2026-09-12,Lunch,23.44,expense,Food
+1,2026-09-13,Coffee,12.54,expense,Food
+1,2026-09-13,Clothes,61.99,expense,Shopping
+1,2026-09-15,Utilities,93.32,expense,Bills
+1,2026-09-15,MRT,17.39,expense,Transport
+1,2026-09-16,Dinner,18.91,expense,Food
+1,2026-09-17,Coffee,12.61,expense,Food
+1,2026-09-18,Fast Food,14.32,expense,Food
+1,2026-09-19,Dinner,12.41,expense,Food
+1,2026-09-20,Coffee,16.07,expense,Food
+1,2026-09-21,Dinner,12.6,expense,Food
+1,2026-09-22,Bus,17.46,expense,Transport
+1,2026-09-23,Coffee,8.39,expense,Food
+1,2026-09-24,Lunch,15.48,expense,Food
+1,2026-09-24,Clothes,159.94,expense,Shopping
+1,2026-09-25,Taxi,4.42,expense,Transport
+1,2026-09-26,Restaurant,23.26,expense,Food
+1,2026-09-26,Electronics,32.01,expense,Shopping
+1,2026-09-27,Coffee,5.34,expense,Food
+1,2026-09-28,MRT,10.39,expense,Transport
+1,2026-09-29,Coffee,10.35,expense,Food

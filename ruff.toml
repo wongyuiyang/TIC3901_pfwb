@@ -1,0 +1,17 @@
+line-length = 100
+extend-exclude = ["frontend", "alembic/versions"]
+
+[lint]
+select = [
+    "E",   # pycodestyle errors
+    "F",   # pyflakes (unused imports, undefined names)
+    "I",   # import sorting
+    "B",   # bugbear (common bugs)
+    "UP",  # pyupgrade (modern syntax)
+]
+
+[format]
+quote-style = "double"
+
+[lint.flake8-bugbear]
+extend-immutable-calls = ["fastapi.Depends", "fastapi.Query"]

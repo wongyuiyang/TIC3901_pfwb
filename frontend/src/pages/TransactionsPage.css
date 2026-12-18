@@ -1,0 +1,713 @@
+/* =========================
+   PAGE
+   ========================= */
+
+.transactions-page {
+  min-height: 100vh;
+  display: flex;
+  background: #f3f4f6;
+  font-family: Arial, sans-serif;
+  color: #111827;
+}
+
+
+/* =========================
+   SIDEBAR
+   ========================= */
+
+.sidebar {
+  width: 240px;
+  min-height: 100vh;
+  background: #2563eb;
+  color: white;
+  padding: 28px 16px;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* iSave branding */
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  margin: 0 8px 40px;
+
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.brand-icon {
+  width: 34px;
+  height: 34px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: white;
+  color: #2563eb;
+
+  border-radius: 10px;
+
+  font-size: 20px;
+  font-weight: 700;
+}
+
+
+/* Sidebar navigation */
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+
+  padding: 11px 14px;
+
+  border-radius: 8px;
+
+  font-size: 15px;
+  font-weight: 500;
+
+  transition: background 0.2s;
+}
+
+.sidebar a:hover {
+  background: #1d4ed8;
+}
+
+
+/* Current page */
+
+.sidebar a.active {
+  background: white;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+
+/* Logout */
+
+.sidebar .logout {
+  margin-top: auto;
+}
+
+
+/* =========================
+   MAIN CONTENT
+   ========================= */
+
+.transactions-content {
+  flex: 1;
+  padding: 42px 48px;
+}
+
+
+/* =========================
+   HEADER
+   ========================= */
+
+.transactions-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  max-width: 900px;
+
+  margin-bottom: 36px;
+}
+
+.title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.transactions-header h1 {
+  margin: 0;
+
+  font-size: 28px;
+  font-weight: 700;
+}
+
+
+/* =========================
+   INFORMATION ICON
+   ========================= */
+
+.info-tooltip {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+}
+
+.info-icon {
+  width: 20px;
+  height: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1.5px solid #6b7280;
+  border-radius: 50%;
+
+  color: #6b7280;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: help;
+}
+
+.tooltip-text {
+  visibility: hidden;
+  opacity: 0;
+
+  position: absolute;
+
+  left: 30px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  width: 230px;
+
+  padding: 9px 12px;
+
+  background: #111827;
+  color: white;
+
+  border-radius: 8px;
+
+  font-size: 12px;
+  font-weight: 400;
+
+  transition: opacity 0.2s;
+
+  z-index: 10;
+}
+
+.info-tooltip:hover .tooltip-text {
+  visibility: visible;
+  opacity: 1;
+}
+
+
+/* =========================
+   ADD TRANSACTION BUTTON
+   ========================= */
+
+.add-transaction-button {
+  border: none;
+
+  background: #2563eb;
+  color: white;
+
+  padding: 10px 16px;
+
+  border-radius: 8px;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  cursor: pointer;
+}
+
+.add-transaction-button:hover {
+  background: #1d4ed8;
+}
+
+
+/* =========================
+   SUMMARY CARDS
+   ========================= */
+
+.summary-cards {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(180px, 1fr));
+
+  gap: 24px;
+
+  max-width: 900px;
+
+  margin-bottom: 28px;
+}
+
+.summary-card {
+  background: white;
+
+  border-radius: 16px;
+
+  padding: 22px;
+
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.summary-card h3 {
+  margin: 0 0 10px;
+
+  color: #6b7280;
+
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.summary-card p {
+  margin: 0;
+
+  font-size: 24px;
+  font-weight: 700;
+}
+
+
+/* Summary colours */
+
+.income-card p {
+  color: #15803d;
+}
+
+.expense-card p {
+  color: #dc2626;
+}
+
+.positive-net {
+  color: #15803d;
+}
+
+.negative-net {
+  color: #dc2626;
+}
+
+
+/* =========================
+   TRANSACTION TABLE CARD
+   ========================= */
+
+.transactions-table-container {
+  max-width: 900px;
+
+  background: white;
+
+  border-radius: 16px;
+
+  padding: 24px;
+
+  box-sizing: border-box;
+
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================
+   FILTERS
+   ========================= */
+
+.filters {
+  display: flex;
+
+  gap: 12px;
+
+  margin-bottom: 22px;
+}
+
+.filters input,
+.filters select {
+  padding: 10px 12px;
+
+  border: 1px solid #d1d5db;
+
+  border-radius: 8px;
+
+  background: white;
+  color: #374151;
+
+  font-size: 14px;
+}
+
+.filters input {
+  flex: 1;
+
+  max-width: 280px;
+}
+
+.filters input:focus,
+.filters select:focus {
+  outline: none;
+
+  border-color: #3b82f6;
+
+  box-shadow:
+    0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+
+/* =========================
+   TABLE
+   ========================= */
+
+.transactions-table {
+  width: 100%;
+
+  border-collapse: collapse;
+}
+
+.transactions-table th {
+  padding: 12px 10px;
+
+  border-bottom: 1px solid #e5e7eb;
+
+  color: #6b7280;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  text-align: left;
+}
+
+.transactions-table td {
+  padding: 15px 10px;
+
+  border-bottom: 1px solid #f3f4f6;
+
+  font-size: 14px;
+}
+
+.transactions-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.transactions-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+
+/* =========================
+   INCOME / EXPENSE BADGES
+   ========================= */
+
+.type-badge {
+  display: inline-block;
+
+  padding: 4px 9px;
+
+  border-radius: 999px;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  text-transform: capitalize;
+}
+
+
+/* Income badge */
+
+.type-badge.income {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+
+/* Expense badge */
+
+.type-badge.expense {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+
+/* =========================
+   AMOUNT COLOURS
+   ========================= */
+
+.income-amount {
+  color: #15803d;
+  font-weight: 600;
+}
+
+.expense-amount {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+
+/* =========================
+   ACTION BUTTONS
+   ========================= */
+
+.action-buttons {
+  display: flex;
+  gap: 6px;
+}
+
+.action-buttons button {
+  padding: 5px 9px;
+
+  border-radius: 6px;
+
+  font-size: 12px;
+
+  cursor: pointer;
+}
+
+
+/* Edit */
+
+.edit-button {
+  border: 1px solid #2563eb;
+
+  background: white;
+  color: #2563eb;
+}
+
+.edit-button:hover {
+  background: #eff6ff;
+}
+
+
+/* Delete */
+
+.delete-button {
+  border: 1px solid #dc2626;
+
+  background: white;
+  color: #dc2626;
+}
+
+.delete-button:hover {
+  background: #fef2f2;
+}
+
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+
+@media (max-width: 900px) {
+
+  .sidebar {
+    width: 190px;
+  }
+
+  .transactions-content {
+    padding: 30px 24px;
+  }
+
+  .summary-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .filters {
+    flex-wrap: wrap;
+  }
+
+  .transactions-table-container {
+    overflow-x: auto;
+  }
+}
+
+
+/* =========================
+   ADD TRANSACTION MODAL
+   ========================= */
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(17, 24, 39, 0.45);
+
+  z-index: 1000;
+}
+
+.transaction-modal {
+  width: 440px;
+  max-width: calc(100% - 40px);
+
+  background: white;
+
+  border-radius: 16px;
+
+  padding: 24px;
+
+  box-sizing: border-box;
+
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.18);
+}
+
+
+/* Modal header */
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 24px;
+}
+
+.modal-header h2 {
+  margin: 0;
+
+  font-size: 21px;
+}
+
+.modal-close-button {
+  border: none;
+  background: transparent;
+
+  color: #6b7280;
+
+  font-size: 26px;
+
+  cursor: pointer;
+}
+
+.modal-close-button:hover {
+  color: #111827;
+}
+
+
+/* Form */
+
+.transaction-form {
+  display: flex;
+  flex-direction: column;
+
+  gap: 17px;
+}
+
+.transaction-form label {
+  display: flex;
+  flex-direction: column;
+
+  gap: 7px;
+
+  color: #374151;
+
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.transaction-form input,
+.transaction-form select {
+  width: 100%;
+
+  padding: 10px 12px;
+
+  box-sizing: border-box;
+
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+
+  background: white;
+
+  color: #111827;
+
+  font-size: 14px;
+}
+
+.transaction-form input:focus,
+.transaction-form select:focus {
+  outline: none;
+
+  border-color: #2563eb;
+
+  box-shadow:
+    0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+
+/* Modal buttons */
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+
+  gap: 10px;
+
+  margin-top: 26px;
+}
+
+.cancel-button,
+.save-transaction-button {
+  padding: 9px 15px;
+
+  border-radius: 8px;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  cursor: pointer;
+}
+
+.cancel-button {
+  border: 1px solid #d1d5db;
+
+  background: white;
+  color: #374151;
+}
+
+.cancel-button:hover {
+  background: #f9fafb;
+}
+
+.save-transaction-button {
+  border: none;
+
+  background: #2563eb;
+  color: white;
+}
+
+.save-transaction-button:hover {
+  background: #1d4ed8;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 20px;
+}
+
+.pagination button {
+  padding: 8px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: #f3f4f6;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  font-size: 14px;
+  color: #374151;
+}
