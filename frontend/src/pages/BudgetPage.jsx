@@ -454,6 +454,8 @@ function BudgetPage() {
           </Link>
           
           <Link to="#">Scenarios</Link>
+
+          <Link to="/reminders">Reminders</Link>
         </nav>
 
         <Link className="logout" to="/">

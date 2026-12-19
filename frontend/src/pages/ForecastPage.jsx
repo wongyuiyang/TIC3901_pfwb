@@ -55,6 +55,7 @@ function ForecastPage() {
           <Link to="/Budget">Budget</Link>
           <Link className="active" to="/forecast">Forecast</Link>
           <Link to="#">Scenarios</Link>
+          <Link to="/reminders">Reminders</Link>
         </nav>
 
         <Link className="logout" to="/">Logout</Link>

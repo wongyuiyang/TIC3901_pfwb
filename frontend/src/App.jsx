@@ -5,6 +5,7 @@ import TransactionsPage from './pages/TransactionsPage'
 import BudgetPage from './pages/BudgetPage'
 import DashboardPage from './pages/DashboardPage'
 import ForecastPage from './pages/ForecastPage'
+import RemindersPage from './pages/RemindersPage'
 
 function App() {
   return (
@@ -17,6 +18,7 @@ function App() {
         <Route path="/budget" element={<BudgetPage />} />
         <Route path="/dashboard" element={<DashboardPage />} />
         <Route path="/forecast" element={<ForecastPage />} />
+        <Route path="/reminders" element={<RemindersPage />} />
       </Routes>
     </BrowserRouter>
   )

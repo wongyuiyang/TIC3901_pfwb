@@ -3,6 +3,8 @@ import { Link } from 'react-router-dom'
 import { PieChart, Pie, Cell, Tooltip, ResponsiveContainer, BarChart, Bar, XAxis, YAxis, CartesianGrid, Legend } from 'recharts'
 import './TransactionsPage.css'
 import './DashboardPage.css'
+import { useReminderRecords } from './reminderData'
+import { ReminderInbox, ReminderPayments, useReminderToday } from './ReminderDashboard'
 
 const TEST_USER_ID = 1
 const API_BASE = 'http://127.0.0.1:8000'
@@ -24,6 +26,8 @@ function DashboardPage() {
   const [categories, setCategories] = useState([])
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
+  const reminders = useReminderRecords()
+  const reminderToday = useReminderToday()
 
   useEffect(() => {
     const controller = new AbortController()
@@ -111,6 +115,7 @@ function DashboardPage() {
           <Link to="/budget">Budget</Link>
           <Link to="/forecast">Forecast</Link>
           <Link to="#">Scenarios</Link>
+          <Link to="/reminders">Reminders</Link>
         </nav>
         <Link className="logout" to="/">Logout</Link>
       </aside>
@@ -125,6 +130,7 @@ function DashboardPage() {
             <select aria-label="Year" value={selectedYear} onChange={e => setSelectedYear(Number(e.target.value))}>
               {[2024, 2025, 2026, 2027, 2028].map(year => <option key={year} value={year}>{year}</option>)}
             </select>
+            <ReminderInbox today={reminderToday} />
           </div>
         </header>
 
@@ -205,6 +211,8 @@ function DashboardPage() {
                   <h2>Top Spending Category</h2>
                   {data.topCategory ? <><strong>{data.topCategory.name}</strong><p>{money(data.topCategory.value)} spent</p><small>{data.expenses > 0 ? `${(data.topCategory.value / data.expenses * 100).toFixed(1)}% of total expenses` : ''}</small></> : <p className="dashboard-empty">No spending yet this month.</p>}
                 </article>
+                <ReminderPayments records={reminders.records} loading={reminders.loading} error={reminders.error}
+                  year={selectedYear} month={selectedMonth} today={reminderToday} />
               </div>
             </section>
           </>
