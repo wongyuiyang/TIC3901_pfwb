@@ -21,6 +21,54 @@ const formatDate = (date) => {
   return `${year}-${month}-${day}`
 }
 
+// API accepts null (no alert) or an integer from 1 to 100.
+// The frontend represents no alert as 0%.
+const getThreshold = (budget) => {
+  const value = Number(budget.warn_at_percent ?? 0)
+  return Number.isInteger(value) && value >= 0 && value <= 100 ? value : 0
+}
+
+const validThreshold = (value) =>
+  value !== '' && Number.isInteger(Number(value)) &&
+  Number(value) >= 0 && Number(value) <= 100
+
+function BudgetThresholdInput({ id, value, onChange }) {
+  return (
+    <div className="budget-threshold-field">
+      <label htmlFor={`${id}-number`}>Budget alert threshold (%)</label>
+      <div className="budget-threshold-controls">
+        <div className="budget-threshold-slider-group">
+          <input
+            id={`${id}-slider`}
+            aria-label="Budget alert threshold slider"
+            type="range"
+            min="0"
+            max="100"
+            step="1"
+            value={Math.min(100, Math.max(0, Number(value) || 0))}
+            onChange={(event) => onChange(event.target.value)}
+          />
+          <div className="budget-threshold-scale"><span>0%</span><span>100%</span></div>
+        </div>
+        <div className="budget-threshold-number">
+          <input
+            id={`${id}-number`}
+            type="number"
+            min="0"
+            max="100"
+            step="1"
+            value={value}
+            onChange={(event) => onChange(event.target.value)}
+            onBlur={() => { if (value === '') onChange('0') }}
+          />
+          <span aria-hidden="true">%</span>
+        </div>
+      </div>
+      <small className="budget-threshold-note">Default is 0% (no alert)</small>
+    </div>
+  )
+}
+
 function BudgetPage() {
   const today = new Date()
 
@@ -45,11 +93,13 @@ function BudgetPage() {
   const [deletingInProgress, setDeletingInProgress] = useState(false)
 
   const [editBudgetAmount, setEditBudgetAmount] = useState('')
+  const [editThreshold, setEditThreshold] = useState('0')
   const [editError, setEditError] = useState('')
   const [savingBudget, setSavingBudget] = useState(false)
 
   const [newBudgetCategory, setNewBudgetCategory] = useState('')
   const [newBudgetAmount, setNewBudgetAmount] = useState('')
+  const [newThreshold, setNewThreshold] = useState('0')
   const [createError, setCreateError] = useState('')
   const [creatingBudget, setCreatingBudget] = useState(false)
   const [refreshBudget, setRefreshBudget] = useState(0)
@@ -199,6 +249,7 @@ function BudgetPage() {
     setShowCreateModal(false)
     setNewBudgetCategory('')
     setNewBudgetAmount('')
+    setNewThreshold('0')
     setCreateError('')
   } 
 
@@ -219,6 +270,11 @@ function BudgetPage() {
     return
   }
 
+  if (!validThreshold(newThreshold)) {
+    setCreateError('Please enter a whole alert percentage between 0 and 100.')
+    return
+  }
+
   setCreatingBudget(true)
 
   try {
@@ -231,6 +287,7 @@ function BudgetPage() {
         user_id: TEST_USER_ID,
         category_id: Number(newBudgetCategory),
         amount: Number(newBudgetAmount),
+        warn_at_percent: Number(newThreshold) === 0 ? null : Number(newThreshold),
         start_date: monthStart,
         end_date: monthEnd,
       }),
@@ -256,6 +313,7 @@ function BudgetPage() {
     setShowCreateModal(false)
     setNewBudgetCategory('')
     setNewBudgetAmount('')
+    setNewThreshold('0')
     setCreateError('')
 
     // Reload budget data and recalculate totals
@@ -283,6 +341,11 @@ function BudgetPage() {
       return
     }
 
+    if (!validThreshold(editThreshold)) {
+      setEditError('Please enter a whole alert percentage between 0 and 100.')
+      return
+    }
+
     setSavingBudget(true)
 
     try {
@@ -295,6 +358,7 @@ function BudgetPage() {
           },
           body: JSON.stringify({
             amount: Number(editBudgetAmount),
+            warn_at_percent: Number(editThreshold) === 0 ? null : Number(editThreshold),
           }),
         }
       )
@@ -617,6 +681,9 @@ function BudgetPage() {
                   ? (categorySpent / budgetLimit) * 100
                   : 0
 
+                const threshold = getThreshold(budget)
+                const alertReached = threshold > 0 && categoryPercentage >= threshold
+
                 return (
                   <div
                     className="budget-category-item"
@@ -634,6 +701,7 @@ function BudgetPage() {
                             onClick={() => {
                               setEditingBudget(budget)
                               setEditBudgetAmount(String(budget.amount))
+                              setEditThreshold(String(getThreshold(budget)))
                               setEditError('')
                             }}
                           >
@@ -662,22 +730,32 @@ function BudgetPage() {
 
                       </div>
 
-                    <div className="budget-progress-track">
-                      <div
-                        className={`budget-progress-fill ${
-                          categoryRemaining < 0 ? 'budget-progress-over' : ''
-                        }`}
-                        style={{
-                          width: `${Math.min(
-                            categoryPercentage,
-                            100
-                          )}%`,
-                        }}
-                      />
-                    </div> 
-                    
-                    <p className="budget-progress-caption">
-                      {categoryPercentage.toFixed(0)}% used
+                    <div className={`budget-threshold-progress ${threshold > 0 ? 'has-threshold' : ''}`}>
+                      <div className="budget-progress-track">
+                        <div
+                          className={`budget-progress-fill ${
+                            categoryRemaining < 0 ? 'budget-progress-over' : ''
+                          }`}
+                          style={{
+                            width: `${Math.min(
+                              categoryPercentage,
+                              100
+                            )}%`,
+                          }}
+                        />
+                      </div>
+                      {threshold > 0 && (
+                        <div className="budget-threshold-marker" style={{ left: `${threshold}%` }}>
+                          <span className="budget-threshold-label" style={{
+                            transform: threshold < 10 ? 'translateX(0)' : threshold > 90 ? 'translateX(-100%)' : 'translateX(-50%)',
+                          }}>{threshold}% alert</span>
+                        </div>
+                      )}
+                    </div>
+                    <p className={`budget-progress-caption ${alertReached ? 'budget-threshold-warning' : ''}`}>
+                      {alertReached
+                        ? `🔔 Your ${threshold}% budget alert threshold has been reached.`
+                        : `${categoryPercentage.toFixed(0)}% used`}
                     </p>
 
                   </div>
@@ -742,6 +820,12 @@ function BudgetPage() {
               step="0.01"
               value={newBudgetAmount}
               onChange={(event) => setNewBudgetAmount(event.target.value)}
+            />
+
+            <BudgetThresholdInput
+              id="create-budget-threshold"
+              value={newThreshold}
+              onChange={setNewThreshold}
             />
 
             {createError && (
@@ -813,6 +897,12 @@ function BudgetPage() {
               step="0.01"
               value={editBudgetAmount}
               onChange={(event) => setEditBudgetAmount(event.target.value)}
+            />
+
+            <BudgetThresholdInput
+              id="edit-budget-threshold"
+              value={editThreshold}
+              onChange={setEditThreshold}
             />
 
             {editError && (

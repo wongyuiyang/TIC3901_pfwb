@@ -323,3 +323,110 @@
 .budget-progress-fill.budget-progress-over {
   background: #dc2626;
 }
+
+/* =========================
+   BUDGET ALERT THRESHOLD
+   ========================= */
+
+.budget-threshold-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.budget-threshold-controls {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.budget-threshold-slider-group {
+  flex: 1;
+  min-width: 0;
+}
+
+.budget-modal .budget-threshold-slider-group input[type="range"] {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  height: 24px;
+  margin: 7px 0 0;
+  accent-color: #2563eb;
+  cursor: pointer;
+}
+
+.budget-threshold-scale {
+  display: flex;
+  justify-content: space-between;
+  color: #6b7280;
+  font-size: 11px;
+}
+
+.budget-threshold-number {
+  position: relative;
+  width: 88px;
+  flex-shrink: 0;
+}
+
+.budget-modal .budget-threshold-number input {
+  padding-right: 26px;
+  appearance: textfield;
+  -moz-appearance: textfield;
+}
+
+.budget-threshold-number input::-webkit-inner-spin-button,
+.budget-threshold-number input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.budget-threshold-number span {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6b7280;
+  pointer-events: none;
+  font-size: 14px;
+}
+
+.budget-threshold-note {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+/* Dashed vertical alert marker */
+
+.budget-threshold-progress {
+  position: relative;
+}
+
+.budget-threshold-progress.has-threshold {
+  margin-top: 18px;
+}
+
+.budget-threshold-marker {
+  position: absolute;
+  top: -5px;
+  bottom: -5px;
+  width: 0;
+  border-left: 2px dashed #dc2626;
+  pointer-events: none;
+}
+
+.budget-threshold-label {
+  position: absolute;
+  bottom: 100%;
+  left: 0;
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 600;
+  color: #dc2626;
+}
+
+/* Alert threshold reached message */
+
+.budget-progress-caption.budget-threshold-warning {
+  color: #b45309;
+  font-weight: 600;
+}
