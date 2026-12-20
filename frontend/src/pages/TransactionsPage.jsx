@@ -600,6 +600,7 @@ function TransactionsPage() {
           <Link to="/budget">Budget</Link>
           <Link to="/forecast">Forecast</Link>
           <Link to="#">Scenarios</Link>
+          <Link to="/reminders">Reminders</Link>
         </nav>
 
         <Link
