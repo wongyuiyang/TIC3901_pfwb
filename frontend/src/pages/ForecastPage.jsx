@@ -18,7 +18,7 @@ function ForecastPage() {
   const [error, setError] = useState('')
 
   useEffect(() => {
-    fetch('http://127.0.0.1:8000/forecast/')
+    fetch('http://127.0.0.1:8000/forecast/?user_id=1')
       .then((response) => {
         if (!response.ok) {
           throw new Error('Unable to load the spending forecast.')
@@ -77,21 +77,65 @@ function ForecastPage() {
 
         {forecast && (
           <>
-            <section>
+            <section className="model-comparison">
+              <h2>Overall Spending Forecast</h2>
+
               <p>
-                Demo forecast using DUMMY data
+                Predictions from three different models for {forecast.forecast_month}.
               </p>
 
-              <h2>Predicted Spending of {forecast.forecast_month} is: 
-                <strong> {formatMoney(forecast.predicted_spending)}</strong></h2>
-              <h1></h1>
+              <div className="model-comparison-grid">
+                {forecast.models.map((model) => (
+                  <article className="model-card" key={model.model_name}>
+                    <h3>{model.model_name}</h3>
+
+                    <h2>{formatMoney(model.predicted_spending)}</h2>
+
+                    <p>
+                      MAE: {formatMoney(model.mae)}
+                    </p>
+                  </article>
+                ))}
+              </div>
+            </section>
+
+
+            <section className="category-forecast">
+              <h2>Spending Forecast by Category</h2>
+
               <p>
-                Model evaluation MAE: {formatMoney(forecast.mae)}
+                Compare predictions from different models for each transaction category.
               </p>
+
+              <div className="category-forecast-grid">
+                {forecast.category_forecasts.map((category) => (
+                  <article
+                    className="category-forecast-card"
+                    key={category.category_id ?? category.category_name}
+                  >
+                    <h3>{category.category_name}</h3>
+
+                    <div className="category-model-list">
+                      {category.models.map((model) => (
+                        <div className="category-model-row" key={model.model_name}>
+                          <div>
+                            <strong>{model.model_name}</strong>
+                            <p>MAE: {formatMoney(model.mae)}</p>
+                          </div>
+
+                          <strong>
+                            {formatMoney(model.predicted_spending)}
+                          </strong>
+                        </div>
+                      ))}
+                    </div>
+                  </article>
+                ))}
+              </div>
             </section>
 
             <section>
-              <p>Historical monthly expenses from DUMMY data: </p>
+              <p>Historical monthly expenses:</p>
               <br />
               <div style={{ width: '100%', height: 320 }}>
                 <ResponsiveContainer width="100%" height="100%">
@@ -133,21 +177,22 @@ function ForecastPage() {
                 </div>
 
                 <div className="guide-notice">
-                  <strong>DUMMY data:</strong> Uses the total DUMMY transactions from
-                  October 2025 to September 2026.
+                  <strong>Data source:</strong> Uses your actual expense transactions
+                  retrieved from the MySQL database.
                 </div>
 
                 <div className="guide-grid">
                   <article className="guide-card">
                     <h3>How it works?</h3>
                     <p>
-                      The model totals expenses for each month, then uses Linear
-                      Regression to learn a trend and predict October 2026 spending.
+                      The system analyses your historical monthly expenses using
+                      three forecasting approaches: Linear Regression, Moving
+                      Average, and Exponential Smoothing. Each model generates
+                      its own prediction for the next month.
                     </p>
                     <p>
-                      The graph shows historical monthly totals; the
-                      <strong> $866.04 </strong>
-                      figure above is the forecast.
+                      The graph shows historical monthly spending totals, while the
+                      forecast above estimates spending for the next month.
                     </p>
                   </article>
 
@@ -175,7 +220,7 @@ function ForecastPage() {
                             </li>
                           </ul>
                       </strong>
-                          
+
                           <p>
                             MAE is the average of these absolute errors:
                           </p>
